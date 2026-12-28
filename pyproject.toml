@@ -1,0 +1,19 @@
+[project]
+name = "secure-cryptography-demo"
+version = "1.0.0"
+description = "A password-based file encryption CLI using AES-GCM"
+requires-python = ">=3.10"
+dependencies = [
+  "cryptography>=43.0,<52",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0,<10",
+]
+
+[project.scripts]
+secure-crypt = "secure_crypt.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
